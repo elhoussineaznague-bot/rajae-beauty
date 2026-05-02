@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" id="html-root">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rajae Beauty Centre - Salon de beauté de luxe au Maroc. Coiffure, Maquillage, Onglerie, Hammam Marocain. رجاء بيوتي سنتر - صالون تجميل فاخر.">
+  <meta name="keywords" content="salon de beauté, coiffure, maquillage, onglerie, hammam marocain, Rajae Beauty Centre, صالون تجميل, مغرب">
+  <meta name="author" content="Rajae Beauty Centre">
+  <meta property="og:title" content="Rajae Beauty Centre | Salon de Beauté de Luxe">
+  <meta property="og:description" content="Votre salon de beauté de luxe au Maroc — Coiffure, Maquillage, Onglerie, Hammam">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Rajae Beauty Centre | صالون رجاء للتجميل</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Rajae Beauty Centre",
+    "description": "Salon de beauté de luxe — Coiffure, Maquillage, Onglerie, Hammam Marocain",
+    "telephone": "+212680029640",
+    "priceRange": "$$",
+    "sameAs": ["https://www.instagram.com/rajae.beauty.center"],
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens": "09:00","closes": "20:00"}
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <img src="logo.png" alt="Rajae Beauty Centre" class="nav-logo-img">
+      </a>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="#offers" class="nav-link" data-i18n="nav.offers">Offres</a>
+        <a href="#testimonials" class="nav-link" data-i18n="nav.testimonials">Avis</a>
+        <a href="#vlogs" class="nav-link" data-i18n="nav.vlogs">Vlogs</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="lang-toggle" onclick="toggleLanguage()">
+          <i class="fas fa-globe"></i>
+          <span id="lang-label">العربية</span>
+        </button>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ====== HERO SECTION ====== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-decor">
+      <div class="decor-circle c1"></div>
+      <div class="decor-circle c2"></div>
+      <div class="decor-circle c3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" data-i18n="hero.badge">Salon de Beauté Premium</div>
+      <h1 class="hero-title">
+        <span data-i18n="hero.title1">Révélez Votre</span><br>
+        <em class="hero-gold" data-i18n="hero.title2">Beauté Naturelle</em>
+      </h1>
+      <p class="hero-subtitle" data-i18n="hero.subtitle">Une expérience beauté unique au cœur du Maroc</p>
+      <div class="hero-cta">
+        <a href="https://wa.me/212680029640" class="btn btn-primary" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i>
+          <span data-i18n="hero.cta1">Prendre RDV</span>
+        </a>
+        <a href="#services" class="btn btn-outline">
+          <span data-i18n="hero.cta2">Découvrir</span>
+          <i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">500+</span><span class="stat-label" data-i18n="hero.stat1">Clientes Satisfaites</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label" data-i18n="hero.stat2">Ans d'Expérience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label" data-i18n="hero.stat3">Note Moyenne</span></div>
+      </div>
+    </div>
+    <a href="#services" class="hero-scroll-btn" aria-label="Scroll">
+      <div class="scroll-dot"></div>
+    </a>
+  </section>
+
+  <!-- ====== SERVICES SECTION ====== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag" data-i18n="services.tag">Nos Prestations</span>
+        <h2 class="section-title" data-i18n="services.title">Services d'Excellence</h2>
+        <p class="section-subtitle" data-i18n="services.subtitle">Des soins premium adaptés à votre beauté</p>
+      </div>
+      <div class="services-grid">
+
+        <!-- Coiffure -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-icon-wrap">
+            <div class="service-icon"><i class="fas fa-cut"></i></div>
+          </div>
+          <h3 data-i18n="services.hair.title">Coiffure</h3>
+          <p data-i18n="services.hair.desc">Coupes, colorations, lissages et coiffures de mariage réalisés par nos expertes</p>
+          <ul class="service-list">
+            <li><span data-i18n="services.hair.item1">Coupe & Brushing</span><span class="price">dès 80 MAD</span></li>
+            <li><span data-i18n="services.hair.item2">Coloration</span><span class="price">dès 200 MAD</span></li>
+            <li><span data-i18n="services.hair.item3">Lissage Brésilien</span><span class="price">dès 350 MAD</span></li>
+            <li><span data-i18n="services.hair.item4">Coiffure Mariée</span><span class="price">dès 500 MAD</span></li>
+          </ul>
+          <a href="https://wa.me/212680029640" class="service-cta" target="_blank" data-i18n="services.book">Réserver →</a>
+        </div>
+
+        <!-- Maquillage -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon-wrap">
+            <div class="service-icon"><i class="fas fa-magic"></i></div>
+          </div>
+          <h3 data-i18n="services.makeup.title">Maquillage</h3>
+          <p data-i18n="services.makeup.desc">Du naturel au glamour, sublimez votre regard pour chaque occasion</p>
+          <ul class="service-list">
+            <li><span data-i18n="services.makeup.item1">Maquillage Jour</span><span class="price">150 MAD</span></li>
+            <li><span data-i18n="services.makeup.item2">Maquillage Soirée</span><span class="price">250 MAD</span></li>
+            <li><span data-i18n="services.makeup.item3">Maquillage Mariée</span><span class="price">dès 500 MAD</span></li>
+            <li><span data-i18n="services.makeup.item4">Sourcils Threading</span><span class="price">50 MAD</span></li>
+          </ul>
+          <a href="https://wa.me/212680029640" class="service-cta" target="_blank" data-i18n="services.book">Réserver →</a>
+        </div>
+
+        <!-- Onglerie -->
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon-wrap">
+            <div class="service-icon"><i class="fas fa-hand-sparkles"></i></div>
+          </div>
+          <h3 data-i18n="services.nails.title">Onglerie</h3>
+          <p data-i18n="services.nails.desc">Manucure, pédicure et nail art pour des ongles parfaits et durables</p>
+          <ul class="service-list">
+            <li><span data-i18n="services.nails.item1">Manucure Classique</span><span class="price">80 MAD</span></li>
+            <li><span data-i18n="services.nails.item2">Pédicure Complète</span><span class="price">100 MAD</span></li>
+            <li><span data-i18n="services.nails.item3">Pose Gel / Résine</span><span class="price">dès 180 MAD</span></li>
+            <li><span data-i18n="services.nails.item4">Nail Art</span><span class="price">dès 50 MAD</span></li>
+          </ul>
+          <a href="https://wa.me/212680029640" class="service-cta" target="_blank" data-i18n="services.book">Réserver →</a>
+        </div>
+
+        <!-- Hammam -->
+        <div class="service-card featured" data-aos="fade-up" data-aos-delay="300">
+          <div class="featured-badge" data-i18n="services.hammam.badge">Signature</div>
+          <div class="service-icon-wrap">
+            <div class="service-icon"><i class="fas fa-spa"></i></div>
+          </div>
+          <h3 data-i18n="services.hammam.title">Hammam Marocain</h3>
+          <p data-i18n="services.hammam.desc">Rituels authentiques inspirés de la tradition marocaine millénaire</p>
+          <ul class="service-list">
+            <li><span data-i18n="services.hammam.item1">Hammam Classique</span><span class="price">120 MAD</span></li>
+            <li><span data-i18n="services.hammam.item2">Hammam Royal</span><span class="price">200 MAD</span></li>
+            <li><span data-i18n="services.hammam.item3">Soin Argan Premium</span><span class="price">280 MAD</span></li>
+            <li><span data-i18n="services.hammam.item4">Forfait Mariée</span><span class="price">dès 600 MAD</span></li>
+          </ul>
+          <a href="https://wa.me/212680029640" class="service-cta" target="_blank" data-i18n="services.book">Réserver →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== OFFERS SECTION ====== -->
+  <section class="offers" id="offers">
+    <div class="offers-bg-pattern"></div>
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag" data-i18n="offers.tag">Promotions</span>
+        <h2 class="section-title light" data-i18n="offers.title">Offres Spéciales</h2>
+        <p class="section-subtitle light" data-i18n="offers.subtitle">Profitez de nos promotions exclusives</p>
+      </div>
+      <div class="offers-grid">
+
+        <div class="offer-card" data-aos="zoom-in" data-aos-delay="0">
+          <span class="offer-ribbon" data-i18n="offers.new">Nouveau</span>
+          <div class="offer-icon"><i class="fas fa-crown"></i></div>
+          <h3 data-i18n="offers.bridal.title">Forfait Mariée Complet</h3>
+          <p data-i18n="offers.bridal.desc">Coiffure + Maquillage + Hammam + Onglerie</p>
+          <div class="offer-price">
+            <span class="old-price">1 800 MAD</span>
+            <span class="new-price">1 400 MAD</span>
+          </div>
+          <a href="https://wa.me/212680029640?text=Je%20suis%20int%C3%A9ress%C3%A9e%20par%20le%20Forfait%20Mari%C3%A9e" class="btn btn-offer" target="_blank" data-i18n="offers.cta">Réserver</a>
+        </div>
+
+        <div class="offer-card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="offer-icon"><i class="fas fa-percentage"></i></div>
+          <h3 data-i18n="offers.weekend.title">Offre Week-end</h3>
+          <p data-i18n="offers.weekend.desc">−20% sur tous les soins Hammam le samedi</p>
+          <div class="offer-price">
+            <span class="new-price big">−20%</span>
+          </div>
+          <a href="https://wa.me/212680029640?text=Je%20veux%20l'offre%20week-end" class="btn btn-offer" target="_blank" data-i18n="offers.cta">Réserver</a>
+        </div>
+
+        <div class="offer-card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="offer-icon"><i class="fas fa-user-friends"></i></div>
+          <h3 data-i18n="offers.duo.title">Offre Duo Amies</h3>
+          <p data-i18n="offers.duo.desc">Venez à 2, bénéficiez de −15% sur vos prestations</p>
+          <div class="offer-price">
+            <span class="new-price big">−15%</span>
+          </div>
+          <a href="https://wa.me/212680029640?text=Je%20veux%20l'offre%20duo%20amies" class="btn btn-offer" target="_blank" data-i18n="offers.cta">Réserver</a>
+        </div>
+
+        <div class="offer-card" data-aos="zoom-in" data-aos-delay="300">
+          <span class="offer-ribbon hot" data-i18n="offers.hot">Populaire</span>
+          <div class="offer-icon"><i class="fas fa-star"></i></div>
+          <h3 data-i18n="offers.monthly.title">Abonnement Mensuel</h3>
+          <p data-i18n="offers.monthly.desc">4 séances Hammam par mois à tarif préférentiel</p>
+          <div class="offer-price">
+            <span class="old-price">480 MAD</span>
+            <span class="new-price">380 MAD</span>
+          </div>
+          <a href="https://wa.me/212680029640?text=Je%20veux%20l'abonnement%20mensuel" class="btn btn-offer" target="_blank" data-i18n="offers.cta">Réserver</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS SECTION ====== -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag" data-i18n="testimonials.tag">Avis Clients</span>
+        <h2 class="section-title" data-i18n="testimonials.title">Ce que Disent nos Clientes</h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text" data-i18n="t1.text">"Un salon d'exception ! Le hammam marocain est une véritable expérience de luxe. Personnel professionnel et attentionné. Je recommande vivement !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">F</div>
+            <div class="author-info">
+              <strong data-i18n="t1.name">Fatima Zahra Benali</strong>
+              <span data-i18n="t1.role">Cliente Fidèle</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text" data-i18n="t2.text">"J'ai fait mon maquillage de mariage ici et c'était absolument parfait. Rajae est une vraie artiste ! Toutes mes invitées m'ont complimentée."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div class="author-info">
+              <strong data-i18n="t2.name">Salma Ouazzani</strong>
+              <span data-i18n="t2.role">Mariée Comblée</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text" data-i18n="t3.text">"La meilleure onglerie de la ville ! Mes ongles durent 3 semaines sans problème. Ambiance magnifique et prix très raisonnables."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">M</div>
+            <div class="author-info">
+              <strong data-i18n="t3.name">Meryem Alaoui</strong>
+              <span data-i18n="t3.role">Cliente Régulière</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text" data-i18n="t4.text">"Je viens pour mes colorations depuis 2 ans. Résultat toujours impeccable et mes cheveux restent en parfaite santé. Le meilleur salon !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">K</div>
+            <div class="author-info">
+              <strong data-i18n="t4.name">Khadija Chakir</strong>
+              <span data-i18n="t4.role">Cliente depuis 2 ans</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testimonial-text" data-i18n="t5.text">"Le forfait mariée était au-delà de mes espérances. Toute l'équipe s'est surpassée pour que je sois parfaite le jour J. Merci !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">N</div>
+            <div class="author-info">
+              <strong data-i18n="t5.name">Nadia Benhida</strong>
+              <span data-i18n="t5.role">Mariée Heureuse</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== VLOGS SECTION ====== -->
+  <section class="vlogs" id="vlogs">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag" data-i18n="vlogs.tag">Journal du Salon</span>
+        <h2 class="section-title" data-i18n="vlogs.title">Nos Vlogs Beauté</h2>
+        <p class="section-subtitle" data-i18n="vlogs.subtitle">Tutoriels, coulisses et tendances beauté</p>
+      </div>
+      <div class="vlogs-grid">
+
+        <div class="vlog-card" data-aos="fade-up" data-aos-delay="0">
+          <a href="https://www.instagram.com/rajae.beauty.center" target="_blank" rel="noopener" class="vlog-thumb vlog-thumb-1">
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <span class="vlog-duration">5:32</span>
+            <div class="vlog-category" data-i18n="vlogs.cat1">Maquillage</div>
+          </a>
+          <div class="vlog-meta">
+            <h4 data-i18n="vlogs.1.title">Tuto Maquillage Mariée 2024</h4>
+            <p data-i18n="vlogs.1.desc">Look glamour parfait pour le grand jour</p>
+          </div>
+        </div>
+
+        <div class="vlog-card" data-aos="fade-up" data-aos-delay="150">
+          <a href="https://www.instagram.com/rajae.beauty.center" target="_blank" rel="noopener" class="vlog-thumb vlog-thumb-2">
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <span class="vlog-duration">8:14</span>
+            <div class="vlog-category" data-i18n="vlogs.cat2">Hammam</div>
+          </a>
+          <div class="vlog-meta">
+            <h4 data-i18n="vlogs.2.title">Rituel Hammam Marocain</h4>
+            <p data-i18n="vlogs.2.desc">Les secrets du hammam traditionnel</p>
+          </div>
+        </div>
+
+        <div class="vlog-card" data-aos="fade-up" data-aos-delay="300">
+          <a href="https://www.instagram.com/rajae.beauty.center" target="_blank" rel="noopener" class="vlog-thumb vlog-thumb-3">
+            <div class="play-btn"><i class="fas fa-play"></i></div>
+            <span class="vlog-duration">6:45</span>
+            <div class="vlog-category" data-i18n="vlogs.cat3">Onglerie</div>
+          </a>
+          <div class="vlog-meta">
+            <h4 data-i18n="vlogs.3.title">Nail Art Tendance Printemps</h4>
+            <p data-i18n="vlogs.3.desc">Les designs les plus demandés du moment</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="vlogs-footer" data-aos="fade-up">
+        <a href="https://www.instagram.com/rajae.beauty.center" target="_blank" rel="noopener" class="btn btn-instagram">
+          <i class="fab fa-instagram"></i>
+          <span data-i18n="vlogs.instagram">Suivre sur Instagram</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT SECTION ====== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag" data-i18n="contact.tag">Localisation</span>
+        <h2 class="section-title" data-i18n="contact.title">Nous Trouver</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4 data-i18n="contact.whatsapp">WhatsApp / Téléphone</h4>
+              <a href="tel:+212680029640">+212 680 029 640</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+            <div>
+              <h4>Instagram</h4>
+              <a href="https://www.instagram.com/rajae.beauty.center" target="_blank">@rajae.beauty.center</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4 data-i18n="contact.hours">Horaires</h4>
+              <p data-i18n="contact.hours.val">Lundi – Samedi : 9h00 – 20h00</p>
+              <p data-i18n="contact.hours.sun">Dimanche : Sur rendez-vous</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4 data-i18n="contact.address">Adresse</h4>
+              <p data-i18n="contact.address.val">Maroc</p>
+              <a href="https://maps.app.goo.gl/Z3UxyqQRnmoXGpDz8" target="_blank" class="map-link" data-i18n="contact.itinerary">Obtenir l'itinéraire →</a>
+            </div>
+          </div>
+
+          <a href="https://wa.me/212680029640" class="btn btn-primary cta-contact" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span data-i18n="contact.cta">Prendre Rendez-Vous</span>
+          </a>
+        </div>
+
+        <div class="map-wrapper" data-aos="fade-left">
+          <iframe
+            src="https://maps.google.com/maps?q=Rajae+Beauty+Centre+Maroc&output=embed&hl=fr&z=15"
+            width="100%"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Localisation Rajae Beauty Centre">
+          </iframe>
+          <a href="https://maps.app.goo.gl/Z3UxyqQRnmoXGpDz8" target="_blank" class="map-open-btn" data-i18n="contact.openMaps">
+            <i class="fas fa-external-link-alt"></i> Ouvrir dans Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">Rajae <span>Beauty Centre</span></div>
+          <p data-i18n="footer.tagline">L'élégance marocaine à votre service</p>
+          <div class="social-links">
+            <a href="https://www.instagram.com/rajae.beauty.center" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/212680029640" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="tel:+212680029640" aria-label="Téléphone"><i class="fas fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.nav">Navigation</h4>
+          <a href="#services" data-i18n="nav.services">Services</a>
+          <a href="#offers" data-i18n="nav.offers">Offres</a>
+          <a href="#testimonials" data-i18n="nav.testimonials">Avis</a>
+          <a href="#vlogs" data-i18n="nav.vlogs">Vlogs</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4 data-i18n="footer.contact">Contact</h4>
+          <p><i class="fab fa-whatsapp"></i> +212 680 029 640</p>
+          <p><i class="fab fa-instagram"></i> @rajae.beauty.center</p>
+          <p><i class="fas fa-clock"></i> <span data-i18n="footer.hours">Lun–Sam : 9h–20h</span></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Rajae Beauty Centre — <span data-i18n="footer.rights">Tous droits réservés</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== WHATSAPP FLOATING BUTTON ====== -->
+  <a href="https://wa.me/212680029640" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="whatsapp-label" data-i18n="wa.label">Prendre RDV</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
