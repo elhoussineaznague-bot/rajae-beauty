@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 90" role="img" aria-label="Rajae Beauty Centre">
+  <defs>
+    <linearGradient id="gld" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#EED47E"/>
+      <stop offset="50%"  stop-color="#C9A96E"/>
+      <stop offset="100%" stop-color="#9A7340"/>
+    </linearGradient>
+    <linearGradient id="gld2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%"   stop-color="#F0D98A"/>
+      <stop offset="100%" stop-color="#B8913A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ── Couronne 3 pics ── -->
+  <!-- Corps principal de la couronne -->
+  <path d="M122,32 L132,16 L141,27 L151,9 L161,27 L170,16 L180,32 Z"
+        fill="url(#gld2)" stroke="#C9A96E" stroke-width="0.4" stroke-linejoin="round"/>
+  <!-- Base de la couronne -->
+  <rect x="121" y="31" width="60" height="6" rx="3" fill="url(#gld2)"/>
+  <!-- Petits losanges (joyaux) sur chaque pic -->
+  <polygon points="132,16 135,20 132,24 129,20" fill="#EED47E" opacity="0.95"/>
+  <polygon points="151,8  155,13 151,18 147,13" fill="#F5E09A"/>
+  <polygon points="170,16 173,20 170,24 167,20" fill="#EED47E" opacity="0.95"/>
+  <!-- Perles sur la base -->
+  <circle cx="134" cy="34" r="2"   fill="#F5E09A" opacity="0.8"/>
+  <circle cx="151" cy="34" r="2.5" fill="#F5E09A"/>
+  <circle cx="168" cy="34" r="2"   fill="#F5E09A" opacity="0.8"/>
+
+  <!-- ── Nom principal : Rajae ── -->
+  <text x="151" y="62"
+    font-family="Georgia,'Book Antiqua',Palatino,serif"
+    font-size="37" font-style="italic" font-weight="bold"
+    fill="url(#gld)" text-anchor="middle" letter-spacing="1.5">Rajae</text>
+
+  <!-- ── Séparateur : lignes + diamant central ── -->
+  <line x1="16"  y1="70.5" x2="120" y2="70.5" stroke="#C9A96E" stroke-width="0.75" opacity="0.7"/>
+  <line x1="182" y1="70.5" x2="286" y2="70.5" stroke="#C9A96E" stroke-width="0.75" opacity="0.7"/>
+  <polygon points="151,65.5 155.5,70.5 151,75.5 146.5,70.5" fill="#C9A96E"/>
+
+  <!-- ── Sous-titre : BEAUTY CENTRE ── -->
+  <text x="151" y="86"
+    font-family="Arial,Helvetica,sans-serif"
+    font-size="9" font-weight="400" letter-spacing="5.5"
+    fill="#C9A96E" text-anchor="middle">BEAUTY CENTRE</text>
+</svg>
